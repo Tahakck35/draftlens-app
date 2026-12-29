@@ -54,7 +54,8 @@
         <ul>
           <li>Player cards for all 10 players: rank, matches and win rate, core/support split, most played heroes, experience on the picked hero</li>
           <li>Your own party marked from the game; other parties guessed from recent games together</li>
-          <li>Heroes that beat each enemy, filtered by position</li>
+          <li>Strong heroes for your role before the first enemy pick, and your own best heroes</li>
+          <li>Heroes that beat each enemy, filtered by position, with the reason for each suggestion</li>
           <li>Team vs team win rate matrix, with an "if picked" preview row</li>
           <li>Pick ideas for teammates who haven't picked yet</li>
           <li>Counter items for your role, including hero-specific answers</li>
@@ -74,23 +75,24 @@
         <ul>
           <li>Match history with positions, KDA, GPM/XPM and links</li>
           <li>Match details: all 10 players ranked by each stat, buildings, net worth graph, lane results</li>
-          <li>Matches recorded on this PC: MMR change per match, MMR and confidence, role performance. Works even with a private profile</li>
+          <li>Matches recorded on this PC: MMR graph, MMR left to the next rank, role performance. Works even with a private profile</li>
         </ul>
       </div>
     </div>
 
     <h2>Screenshots</h2>
     <div class="shots">
+      <figure class="wide"><img src="screenshots/suggestions.jpg" alt="Hero suggestions while the enemies pick"><figcaption>Hero suggestions while the enemies pick</figcaption></figure>
       <figure class="wide"><img src="screenshots/draft-players.jpg" alt="Player cards during the draft"><figcaption>Player cards during the draft</figcaption></figure>
       <figure class="wide"><img src="screenshots/draft-analysis.jpg" alt="Counters, win rate matrix and counter items"><figcaption>Counters, win rate matrix and counter items</figcaption></figure>
-      <figure class="wide"><img src="screenshots/profile.jpg" alt="Matches recorded on this PC"><figcaption>Matches recorded on this PC</figcaption></figure>
+      <figure class="wide"><img src="screenshots/profile.jpg" alt="Matches recorded on this PC"><figcaption>Profile: MMR graph, next rank and matches recorded on this PC</figcaption></figure>
       <figure class="wide"><img src="screenshots/match-detail.jpg" alt="Match details"><figcaption>Match details</figcaption></figure>
-      <figure><img src="screenshots/overlay.png" alt="In-game overlay" style="width:200px"><figcaption>In-game overlay</figcaption></figure>
+      <figure><img src="screenshots/overlay.png" alt="In-game overlay" style="width:160px"><figcaption>In-game overlay</figcaption></figure>
     </div>
     <p class="lead" style="margin-top:8px">Screenshots use sample data.</p>
 
     <h2>Data</h2>
-    <p>Player cards, match history and match details come from the public <a href="https://www.opendota.com">OpenDota</a> API. Matchups are based on the last year of pro matches and adjusted with overall hero win rates. Responses are cached on your PC to keep requests low. DraftLens needs no API key and no account.</p>
+    <p>Player cards, match history and match details come from the public <a href="https://www.opendota.com">OpenDota</a> API. Matchups come from millions of recent public matches in your rank group (or Turbo) and ship with the app. Responses are cached on your PC to keep requests low. DraftLens needs no API key and no account.</p>
 
     <h2>Status</h2>
     <p>Version 1.0 has been submitted to the Overwolf store and is under review. Updates will follow with fixes and new features.</p>

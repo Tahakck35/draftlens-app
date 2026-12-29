@@ -14,7 +14,8 @@ DraftLens is a minimal alternative to Dota Plus. Draft analysis lives in a separ
 **Draft (hero selection)**
 - Player cards for all 10 players: rank, matches and win rate, core/support split, most played heroes, experience on the picked hero.
 - Your own party marked from the game; other parties guessed from recent games together.
-- Heroes that beat each enemy, filtered by position and sorted by matchup advantage.
+- Strong heroes for your role before the first enemy pick, and your own best heroes.
+- Heroes that beat each enemy, filtered by position, with the reason for each suggestion.
 - Team vs team win rate matrix, with an "if picked" preview row.
 - Pick ideas for teammates who haven't picked yet.
 - Counter items for your role, including hero-specific answers.
@@ -27,11 +28,13 @@ DraftLens is a minimal alternative to Dota Plus. Draft analysis lives in a separ
 **Profile**
 - Match history with positions, KDA, GPM/XPM and links.
 - Match details: all 10 players ranked by each stat, buildings, net worth graph, lane results.
-- Matches recorded on this PC: MMR change per match, MMR and confidence, role performance. Works even with a private profile.
+- Matches recorded on this PC: MMR graph, MMR left to the next rank, role performance. Works even with a private profile.
 
 ## Screenshots
 
 Screenshots use sample data.
+
+![Hero suggestions](screenshots/suggestions.jpg)
 
 ![Player cards](screenshots/draft-players.jpg)
 
@@ -43,7 +46,7 @@ Screenshots use sample data.
 
 ## Data
 
-Player cards, match history and match details come from the public [OpenDota](https://www.opendota.com) API. Matchups are based on the last year of pro matches and adjusted with overall hero win rates. Responses are cached on your PC to keep requests low. DraftLens needs no API key and no account.
+Player cards, match history and match details come from the public [OpenDota](https://www.opendota.com) API. Matchups come from millions of recent public matches in your rank group (or Turbo) and ship with the app. Responses are cached on your PC to keep requests low. DraftLens needs no API key and no account.
 
 ## Privacy
 
